@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">
+  <NFe>
+    <infNFe Id="NFe35240212345678000195550010000002011234567892" versao="4.00">
+      <ide>
+        <nNF>201</nNF>
+        <serie>1</serie>
+        <dhEmi>2024-02-10T09:00:00-03:00</dhEmi>
+        <natOp>Venda de Mercadoria</natOp>
+      </ide>
+      <emit>
+        <CNPJ>12345678000195</CNPJ>
+        <xNome>Supermercado Central LTDA</xNome>
+        <xFant>SuperCentral</xFant>
+        <enderEmit>
+          <UF>SP</UF>
+          <xMun>São Paulo</xMun>
+        </enderEmit>
+      </emit>
+      <dest>
+        <CNPJ>55667788000199</CNPJ>
+        <xNome>Restaurante Bom Sabor LTDA</xNome>
+        <enderDest>
+          <UF>SP</UF>
+          <xMun>Santo André</xMun>
+        </enderDest>
+      </dest>
+      <det nItem="1">
+        <prod>
+          <cProd>001</cProd>
+          <xProd>Arroz Tipo 1 5kg</xProd>
+          <NCM>10063021</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>80</qCom>
+          <vUnCom>23.50</vUnCom>
+          <vProd>1880.00</vProd>
+        </prod>
+        <imposto>
+          <ICMS><ICMS00><vICMS>338.40</vICMS></ICMS00></ICMS>
+          <PIS><PISAliq><vPIS>31.02</vPIS></PISAliq></PIS>
+          <COFINS><COFINSAliq><vCOFINS>142.88</vCOFINS></COFINSAliq></COFINS>
+        </imposto>
+      </det>
+      <det nItem="2">
+        <prod>
+          <cProd>004</cProd>
+          <xProd>Açúcar Refinado 1kg</xProd>
+          <NCM>17019900</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>300</qCom>
+          <vUnCom>4.90</vUnCom>
+          <vProd>1470.00</vProd>
+        </prod>
+        <imposto>
+          <ICMS><ICMS00><vICMS>264.60</vICMS></ICMS00></ICMS>
+          <PIS><PISAliq><vPIS>24.26</vPIS></PISAliq></PIS>
+          <COFINS><COFINSAliq><vCOFINS>111.72</vCOFINS></COFINSAliq></COFINS>
+        </imposto>
+      </det>
+      <det nItem="3">
+        <prod>
+          <cProd>005</cProd>
+          <xProd>Café Torrado 500g</xProd>
+          <NCM>09012100</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>120</qCom>
+          <vUnCom>18.90</vUnCom>
+          <vProd>2268.00</vProd>
+        </prod>
+        <imposto>
+          <ICMS><ICMS00><vICMS>408.24</vICMS></ICMS00></ICMS>
+          <PIS><PISAliq><vPIS>37.42</vPIS></PISAliq></PIS>
+          <COFINS><COFINSAliq><vCOFINS>172.37</vCOFINS></COFINSAliq></COFINS>
+        </imposto>
+      </det>
+      <det nItem="4">
+        <prod>
+          <cProd>006</cProd>
+          <xProd>Leite Integral 1L</xProd>
+          <NCM>04012010</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>250</qCom>
+          <vUnCom>5.80</vUnCom>
+          <vProd>1450.00</vProd>
+        </prod>
+        <imposto>
+          <ICMS><ICMS00><vICMS>261.00</vICMS></ICMS00></ICMS>
+          <PIS><PISAliq><vPIS>23.93</vPIS></PISAliq></PIS>
+          <COFINS><COFINSAliq><vCOFINS>110.20</vCOFINS></COFINSAliq></COFINS>
+        </imposto>
+      </det>
+      <total>
+        <ICMSTot>
+          <vProd>7068.00</vProd>
+          <vNF>7068.00</vNF>
+          <vICMS>1272.24</vICMS>
+          <vIPI>0.00</vIPI>
+          <vPIS>116.63</vPIS>
+          <vCOFINS>537.17</vCOFINS>
+          <vFrete>0.00</vFrete>
+          <vDesc>0.00</vDesc>
+        </ICMSTot>
+      </total>
+    </infNFe>
+  </NFe>
+</nfeProc>

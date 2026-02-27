@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">
+  <NFe>
+    <infNFe Id="NFe35240312345678000195550010000003011234567894" versao="4.00">
+      <ide>
+        <nNF>301</nNF>
+        <serie>1</serie>
+        <dhEmi>2024-03-05T08:15:00-03:00</dhEmi>
+        <natOp>Venda de Mercadoria</natOp>
+      </ide>
+      <emit>
+        <CNPJ>12345678000195</CNPJ>
+        <xNome>Supermercado Central LTDA</xNome>
+        <xFant>SuperCentral</xFant>
+        <enderEmit>
+          <UF>SP</UF>
+          <xMun>São Paulo</xMun>
+        </enderEmit>
+      </emit>
+      <dest>
+        <CNPJ>44556677000188</CNPJ>
+        <xNome>Padaria Pão Dourado LTDA</xNome>
+        <enderDest>
+          <UF>SP</UF>
+          <xMun>Guarulhos</xMun>
+        </enderDest>
+      </dest>
+      <det nItem="1">
+        <prod>
+          <cProd>004</cProd>
+          <xProd>Açúcar Refinado 1kg</xProd>
+          <NCM>17019900</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>500</qCom>
+          <vUnCom>4.90</vUnCom>
+          <vProd>2450.00</vProd>
+        </prod>
+        <imposto>
+          <ICMS><ICMS00><vICMS>441.00</vICMS></ICMS00></ICMS>
+          <PIS><PISAliq><vPIS>40.43</vPIS></PISAliq></PIS>
+          <COFINS><COFINSAliq><vCOFINS>186.20</vCOFINS></COFINSAliq></COFINS>
+        </imposto>
+      </det>
+      <det nItem="2">
+        <prod>
+          <cProd>005</cProd>
+          <xProd>Café Torrado 500g</xProd>
+          <NCM>09012100</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>200</qCom>
+          <vUnCom>18.90</vUnCom>
+          <vProd>3780.00</vProd>
+        </prod>
+        <imposto>
+          <ICMS><ICMS00><vICMS>680.40</vICMS></ICMS00></ICMS>
+          <PIS><PISAliq><vPIS>62.37</vPIS></PISAliq></PIS>
+          <COFINS><COFINSAliq><vCOFINS>287.28</vCOFINS></COFINSAliq></COFINS>
+        </imposto>
+      </det>
+      <det nItem="3">
+        <prod>
+          <cProd>006</cProd>
+          <xProd>Leite Integral 1L</xProd>
+          <NCM>04012010</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>400</qCom>
+          <vUnCom>5.80</vUnCom>
+          <vProd>2320.00</vProd>
+        </prod>
+        <imposto>
+          <ICMS><ICMS00><vICMS>417.60</vICMS></ICMS00></ICMS>
+          <PIS><PISAliq><vPIS>38.28</vPIS></PISAliq></PIS>
+          <COFINS><COFINSAliq><vCOFINS>176.32</vCOFINS></COFINSAliq></COFINS>
+        </imposto>
+      </det>
+      <det nItem="4">
+        <prod>
+          <cProd>007</cProd>
+          <xProd>Macarrão Espaguete 500g</xProd>
+          <NCM>19021100</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>350</qCom>
+          <vUnCom>3.90</vUnCom>
+          <vProd>1365.00</vProd>
+        </prod>
+        <imposto>
+          <ICMS><ICMS00><vICMS>245.70</vICMS></ICMS00></ICMS>
+          <PIS><PISAliq><vPIS>22.52</vPIS></PISAliq></PIS>
+          <COFINS><COFINSAliq><vCOFINS>103.74</vCOFINS></COFINSAliq></COFINS>
+        </imposto>
+      </det>
+      <total>
+        <ICMSTot>
+          <vProd>9915.00</vProd>
+          <vNF>9915.00</vNF>
+          <vICMS>1784.70</vICMS>
+          <vIPI>0.00</vIPI>
+          <vPIS>163.60</vPIS>
+          <vCOFINS>753.54</vCOFINS>
+          <vFrete>0.00</vFrete>
+          <vDesc>0.00</vDesc>
+        </ICMSTot>
+      </total>
+    </infNFe>
+  </NFe>
+</nfeProc>
